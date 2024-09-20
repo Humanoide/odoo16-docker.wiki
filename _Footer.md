@@ -1,0 +1,1 @@
+Esto sería el pie de página, pero por ahora no hago nada
