@@ -1,4 +1,4 @@
-Par poder controlar pagarés o confiurming recibidos en cartera, procedemos de la siguiente manera:
+Par poder controlar pagarés o confirming recibidos en cartera, procedemos de la siguiente manera:
 
 Instalamos el módulo account_payment_promissory_note
 
