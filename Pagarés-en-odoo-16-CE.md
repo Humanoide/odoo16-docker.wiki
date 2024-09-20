@@ -7,9 +7,10 @@ https://github.com/OCA/account-payment
 Creamos una cuenta 431001 PAGARÉS EN CARTERA , que será de activos circulantes y SI CONCILIABLE
 
 Creamos un diario para registrar la llegada del pagaré o confirming y marcar la factura como pagada:
-> NOMBRE: PAGARES EN CARTERA
-> CUENTA: 431001
-> CUENTAS DE COBROS Y PAGOS PENDIENTES: 431001
+*  NOMBRE: PAGARES EN CARTERA
+*  CUENTA: 431001
+* CUENTAS DE COBROS Y PAGOS PENDIENTES: 431001
+* TIPO DE DIARIO: banco
 
 Cuando llega el pagaré o confirming que paga una factura se paga con el diario PAGARES EN CARTERA, se marca la casilla PAGARÉ y se pone el vencimiento.
 
